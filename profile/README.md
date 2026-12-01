@@ -32,3 +32,7 @@
 - **Security:** Report vulnerabilities privately via [GitHub Security Advisories](https://github.com/kabiro-org/kabiro/security/advisories/new) or `security@kabiro.org`.
 - **Contact:** `hello@kabiro.org` · [GitHub Discussions](https://github.com/kabiro-org/kabiro/discussions)
 - **Methodology & Enterprise Advisory:** Built alongside [Agentic Enterprise Architecture](https://agentic-enterprise-architecture.com/en/).
+
+### Why “Kabiro”?
+
+Named after *Kabeirô* (sea nymph and consort of Hephaestus, god of the forge) and the *Kabeiroi* of Greek antiquity — divine master smiths and protectors of seafarers. Kabiro unites both archetypes for modern engineering: **disciplined craft** inside isolated Kubernetes Workspaces and **safe navigation** through clear governance and human approval gates.

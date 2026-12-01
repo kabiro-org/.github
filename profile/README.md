@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kabiro.org">
-    <img src="./banner.png" alt="Kabiro — The Sovereign Open Software Factory" width="100%" />
+    <img src="https://raw.githubusercontent.com/kabiro-org/.github/main/profile/banner.png" alt="Kabiro — The Sovereign Open Software Factory" width="100%" />
   </a>
 </p>
 
